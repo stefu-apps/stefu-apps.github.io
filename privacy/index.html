@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности — приложения Stefu</title>
+<meta name="description" content="Политика конфиденциальности приложений Stefu: что хранится на телефоне и что и куда отправляется.">
+<style>
+  :root {
+    --bg: #fbf8f9; --card: #ffffff; --text: #241b20; --muted: #6b5d64;
+    --accent: #ad2f5b; --border: #ead9e0; --code: #f3eaee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17121a; --card: #211a24; --text: #f1e8ee; --muted: #b3a3ad;
+      --accent: #ef7aa3; --border: #3a2d3c; --code: #2c2230;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #17121a; --card: #211a24; --text: #f1e8ee; --muted: #b3a3ad;
+    --accent: #ef7aa3; --border: #3a2d3c; --code: #2c2230;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 780px; margin: 0 auto; padding: 28px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 6px; }
+  h2 { font-size: 1.3rem; margin: 40px 0 10px; padding-top: 8px; border-top: 1px solid var(--border); }
+  h3 { font-size: 1.05rem; margin: 22px 0 6px; }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-left: 22px; }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); margin-bottom: 20px; }
+  .box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin: 14px 0; }
+  .toc { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 8px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; }
+  .scroll { overflow-x: auto; }
+  code { background: var(--code); padding: 1px 5px; border-radius: 5px; font-size: 0.9em; }
+  .en { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Политика конфиденциальности приложений Stefu</h1>
+<p class="meta">Действует с 1 ноября 2026 года, обновлено 21 декабря 2026 года · Разработчик: Stefu Stepan · Связь: <a href="mailto:stefu.apps@gmail.com">stefu.apps@gmail.com</a></p>
+
+<div class="box">
+  <p><strong>Коротко.</strong> Приложения Stefu работают без аккаунта и без сервера разработчика. Всё, что вы вводите, хранится только на вашем телефоне. Разработчик эти данные не получает и не видит. В приложениях нет рекламы, аналитики и трекеров.</p>
+  <p>Некоторые функции выходят в интернет — например, ИИ-помощник по вашему собственному ключу или курсы валют. Что именно и куда отправляется, сказано ниже отдельно для каждого приложения.</p>
+</div>
+
+<p><strong>Приложения:</strong></p>
+<div class="toc">
+  <a href="#wallet">Wallet</a> <a href="#planner">Planner</a> <a href="#notes">Notes</a>
+  <a href="#contacts">Contacts</a> <a href="#supplies">Supplies</a> <a href="#projects">Projects</a>
+  <a href="#lessons">Lessons</a> <a href="#business">Business</a> <a href="#scripts">Scripts</a> <a href="#auto">Auto</a> <a href="#clients">Clients</a>
+  <a href="#languages">English, Deutsch, Română, Türkçe, Français, Español, Polski, Italiano, Português</a>
+</div>
+
+<h2 id="common">Общее для всех приложений</h2>
+
+<h3>Где хранятся данные</h3>
+<p>В памяти приложения на вашем устройстве. Удаление приложения удаляет все его данные с телефона. Резервные копии вы делаете сами: сохраняете файл и сами решаете, куда его положить (например, в свою папку на Google Диске). Разработчик к этим копиям доступа не имеет.</p>
+
+<h3>ИИ-помощник</h3>
+<p>Там, где он есть, ИИ-помощник выключен, пока вы не введёте свой ключ API выбранного провайдера. Тогда текст запроса и данные, нужные для ответа, отправляются <strong>напрямую с телефона</strong> этому провайдеру (Anthropic, OpenAI, Google Gemini, Mistral или OpenRouter — в зависимости от приложения и вашего выбора) по защищённому соединению. Ключ хранится на телефоне. Обработку запроса определяет политика выбранного провайдера.</p>
+
+<h3>Уведомления</h3>
+<p>Напоминания планируются на телефоне и показываются системой. Для них не нужен ни интернет, ни сервер.</p>
+
+<h3>Чего нет</h3>
+<ul>
+  <li>Рекламы, аналитики, трекеров, сбора сведений об устройстве.</li>
+  <li>Продажи или передачи ваших данных третьим лицам.</li>
+  <li>Входа через аккаунт: ни одно приложение из этого списка его не требует.</li>
+</ul>
+
+<h2 id="wallet">Stefu Wallet</h2>
+<p>Личный кошелёк: счета, операции, бюджеты, плановые платежи. Всё хранится на телефоне.</p>
+<div class="scroll"><table>
+  <tr><th>Когда выходит в интернет</th><th>Что отправляется</th><th>Куда</th></tr>
+  <tr><td>Курсы валют</td><td>Только код базовой валюты (например, «EUR»)</td><td>open.er-api.com</td></tr>
+</table></div>
+<p><strong>Разрешения:</strong> уведомления — напоминания о плановых платежах; биометрия — вход по отпечатку, если вы его включили (отпечаток проверяет система, приложение его не получает). Микрофон — только по нажатию на кнопку голосового ассистента: речь распознаётся на телефоне и никуда не отправляется.</p>
+
+<h2 id="planner">Stefu Planner</h2>
+<p>Привычки и задачи с очками. Всё хранится на телефоне.</p>
+<div class="scroll"><table>
+  <tr><th>Когда выходит в интернет</th><th>Что отправляется</th><th>Куда</th></tr>
+  <tr><td>ИИ-помощник (по желанию, ваш ключ)</td><td>Текст запроса</td><td>Anthropic или OpenAI</td></tr>
+</table></div>
+<p><strong>Автокопия</strong> (по желанию) сохраняет архив в выбранную вами папку; разработчик доступа к ней не имеет.</p>
+<p><strong>Разрешения:</strong> уведомления и точные будильники — напоминания о задачах в заданное время; камера — по нажатию, чтобы сделать снимок для записи (снимок остаётся на телефоне); микрофон — только по нажатию на кнопку голосового ассистента: речь распознаётся на телефоне и никуда не отправляется.</p>
+
+<h2 id="notes">Stefu Notes</h2>
+<p>Заметки Markdown и таблицы. Всё хранится на телефоне.</p>
+<div class="scroll"><table>
+  <tr><th>Когда выходит в интернет</th><th>Что отправляется</th><th>Куда</th></tr>
+  <tr><td>ИИ-помощник (по желанию, ваш ключ)</td><td>Текст запроса; при «Переписать» — выбранная заметка</td><td>Anthropic, OpenAI, Google Gemini, OpenRouter или указанный вами совместимый сервис</td></tr>
+  <tr><td>Картинки в готовых примерах</td><td>Ничего вашего — только загрузка картинок</td><td>upload.wikimedia.org, flagcdn.com</td></tr>
+</table></div>
+<p><strong>Синхронизация с папкой</strong> (по желанию): заметки и таблицы записываются файлами в выбранную вами папку на телефоне. Приложение само их никуда не отправляет; дальше их переносит программа, которую выбрали вы (например, Syncthing).</p>
+<p><strong>Чтение вслух</strong> выполняет системный синтезатор речи телефона.</p>
+<p><strong>Разрешения:</strong> уведомления и точные будильники — напоминания из таблиц в заданное время.</p>
+
+<h2 id="contacts">Stefu Contacts</h2>
+<p>Личная CRM: люди, встречи, напоминания. Всё хранится на телефоне.</p>
+<p>Приложение не отправляет данные в интернет. Ссылки на соцсети и мессенджеры, которые вы сами записали у человека, открываются в браузере или в соответствующем приложении.</p>
+<p><strong>Разрешения:</strong> контакты — только когда вы нажимаете «Импорт из телефонной книги»; выбранные контакты копируются внутрь приложения и никуда не отправляются. Камера — по нажатию, чтобы сфотографировать человека. Фото, которое вы сами отправили в приложение через «Поделиться» из галереи, копируется внутрь приложения и никуда не уходит. Уведомления и точные будильники — напоминания о днях рождения и делах. Микрофон — только по нажатию на кнопку голосового ассистента: речь распознаётся на телефоне и никуда не отправляется.</p>
+
+<h2 id="supplies">Stefu Supplies</h2>
+<p>Запасы, блюда, закупки, журнал питания, список покупок. Всё хранится на телефоне.</p>
+<div class="scroll"><table>
+  <tr><th>Когда выходит в интернет</th><th>Что отправляется</th><th>Куда</th></tr>
+  <tr><td>Курсы валют</td><td>Только код валюты</td><td>open.er-api.com, cdn.jsdelivr.net</td></tr>
+  <tr><td>Поиск товара по штрихкоду</td><td>Только номер штрихкода — и только если его нет в ваших запасах</td><td>Open Food Facts (world.openfoodfacts.org)</td></tr>
+  <tr><td>ИИ-помощник (по желанию, ваш ключ)</td><td>Текст запроса и данные, нужные для ответа</td><td>Anthropic или OpenAI</td></tr>
+</table></div>
+<p><strong>Автокопия</strong> (по желанию) сохраняет архив в выбранную вами папку — например, на ваш Google Диск. Её туда записывает система Android от вашего имени; разработчик доступа к ней не имеет.</p>
+<p>Оценки питания в приложении — справочный расчёт, не медицинская рекомендация.</p>
+<p><strong>Разрешения:</strong> камера — только чтобы читать штрихкоды, изображение обрабатывается на телефоне и не сохраняется; уведомления — о заканчивающихся запасах, сроках годности и шагах рецепта. Микрофон — только по нажатию на кнопку голосового ассистента: речь распознаётся на телефоне и никуда не отправляется.</p>
+
+<h2 id="projects">Stefu Projects</h2>
+<p>Проекты, задачи, диаграмма Гантта, платежи. Всё хранится на телефоне.</p>
+<div class="scroll"><table>
+  <tr><th>Когда выходит в интернет</th><th>Что отправляется</th><th>Куда</th></tr>
+  <tr><td>Курсы валют</td><td>Только код валюты</td><td>open.er-api.com</td></tr>
+  <tr><td>ИИ-помощник (по желанию, ваш ключ)</td><td>Текст запроса</td><td>Anthropic, OpenAI, Google Gemini или Mistral</td></tr>
+</table></div>
+<p><strong>Разрешения:</strong> уведомления — напоминания о сроках. Фото и файлы выбираются через системное окно выбора, приложение видит только то, что вы выбрали. Микрофон — только по нажатию на кнопку голосового ассистента: речь распознаётся на телефоне и никуда не отправляется.</p>
+
+<h2 id="lessons">Stefu Lessons</h2>
+<p>Курсы и уроки. Прогресс, заметки и настройки хранятся на телефоне.</p>
+<div class="scroll"><table>
+  <tr><th>Когда выходит в интернет</th><th>Что отправляется</th><th>Куда</th></tr>
+  <tr><td>Картинки в уроках</td><td>Ничего вашего — только загрузка картинок</td><td>upload.wikimedia.org</td></tr>
+  <tr><td>ИИ-генерация курсов и уроков (по желанию, ваш ключ)</td><td>Название курса, тема или урок, для которых нужно создать содержание</td><td>Anthropic, OpenAI, Google Gemini или Mistral</td></tr>
+</table></div>
+<p><strong>Автокопия</strong> (по желанию) раз в неделю сохраняет архив в выбранную вами папку — например, на ваш Google Диск. Её туда записывает система Android от вашего имени; разработчик доступа к ней не имеет.</p>
+<p><strong>Чтение вслух</strong> выполняет системный синтезатор речи телефона; чтобы оно не прерывалось при выключенном экране, приложение запускает фоновое воспроизведение с уведомлением.</p>
+<p><strong>Разрешения:</strong> уведомления и точные будильники — напоминания о занятиях в выбранное вами время; фоновое воспроизведение — чтение вслух. Микрофон — только по нажатию на кнопку голосового ассистента: речь распознаётся на телефоне и никуда не отправляется.</p>
+
+<h2 id="business">Stefu Business</h2>
+<p>Финансовые модели бизнеса. Все модели и расчёты хранятся на телефоне. Расчёты — справочные, это не финансовая или инвестиционная консультация.</p>
+<div class="scroll"><table>
+  <tr><th>Когда выходит в интернет</th><th>Что отправляется</th><th>Куда</th></tr>
+  <tr><td>ИИ-помощник (по желанию, ваш ключ)</td><td>Текст запроса и данные модели, нужные для ответа</td><td>Anthropic, OpenAI, Google Gemini или Mistral</td></tr>
+</table></div>
+
+<h2 id="scripts">Stefu Scripts</h2>
+<p>Редактор киносценариев. Сценарии, персонажи и локации хранятся на телефоне. Приложение не выходит в интернет.</p>
+<p><strong>Разрешения:</strong> камера и выбор фото — по нажатию, для аватаров персонажей и обложек локаций; снимки остаются в приложении. Читка вслух выполняется системным синтезатором речи.</p>
+
+<h2 id="auto">Stefu Auto</h2>
+<p>Справочник автомобилиста: каталог машин, дорожные знаки, правила, устройство, техобслуживание и тест. Всё, что вы добавили или изменили, хранится на телефоне. Приложение не выходит в интернет и не просит разрешений.</p>
+<p><strong>Резервная копия</strong> — файл, который вы сами сохраняете через «Экспорт» и сами решаете, куда отправить; «Импорт» читает только файл, выбранный вами в системном окне.</p>
+
+<h2 id="clients">Stefu Clients</h2>
+<p>Клиенты, заказы, оплаты и рассылки. Клиенты, заказы, оплаты, заметки и файлы хранятся на телефоне.</p>
+<p>По умолчанию приложение ничего не отправляет само: письма открываются в вашей почтовой программе, сообщения WhatsApp и SMS — в соответствующем приложении с готовым текстом, отправляете их вы. Разрешения на отправку SMS у приложения нет.</p>
+<div class="scroll"><table>
+  <tr><th>Когда выходит в интернет</th><th>Что отправляется</th><th>Куда</th></tr>
+  <tr><td>Рассылка через свой сервер (по желанию: вы сами указываете адрес сервера в настройках рассылок)</td><td>Адреса и имена получателей, тема и текст писем, имя и адрес отправителя</td><td>Только на ваш собственный сервер (файл на вашем хостинге или ваш сервер на Railway). Он отправляет письма через ваш почтовый ящик. Разработчик к этому серверу доступа не имеет</td></tr>
+</table></div>
+<p><strong>Получатели писем.</strong> Если вы включили свой сервер, он может отмечать, открыто ли письмо (невидимая картинка — по умолчанию выключено), переходы по ссылкам и нажатие «Отписаться» (по умолчанию включено). Эти отметки хранятся на вашем сервере и в приложении на вашем телефоне; разработчик их не получает. Отправляя рассылки, вы сами отвечаете за согласие получателей и за соблюдение законов о рассылках.</p>
+<p><strong>Пароль почтового ящика и ключ сервера</strong> хранятся только на телефоне и в резервную копию не попадают.</p>
+<p><strong>Разрешения:</strong> контакты — только когда вы нажимаете «Импорт из телефонной книги»; выбранные люди копируются внутрь приложения и никуда не отправляются. Камера — по нажатию, чтобы сфотографировать клиента или сделать фото к заметке. Фото, которое вы сами отправили в приложение через «Поделиться», копируется внутрь приложения. Уведомления и точные будильники — напоминания о сроках заказов и задачах. Микрофон — только по нажатию на кнопку голосового ассистента: речь распознаётся на телефоне и никуда не отправляется.</p>
+
+<h2 id="languages">Языковые тренажёры</h2>
+<p id="english"></p><p id="deutsch"></p><p id="romana"></p><p id="turkce"></p><p id="francais"></p><p id="espanol"></p><p id="polski"></p><p id="italiano"></p><p id="portugues"></p>
+<p>Stefu English, Stefu Deutsch, Stefu Română, Stefu Türkçe, Stefu Français, Stefu Español, Stefu Polski, Stefu Italiano и Stefu Português устроены одинаково. Словарь, уроки, ваш прогресс и настройки хранятся на телефоне.</p>
+<div class="scroll"><table>
+  <tr><th>Когда выходит в интернет</th><th>Что отправляется</th><th>Куда</th></tr>
+  <tr><td>Перевод слова или фразы, которых нет во встроенном словаре</td><td>Только это слово или фраза</td><td>Сервис перевода MyMemory (api.mymemory.translated.net); в части версий также Google Translate</td></tr>
+  <tr><td>Ссылки на статьи и книги</td><td>Ничего — ссылка открывается в браузере</td><td>Сайт, на который ведёт ссылка</td></tr>
+</table></div>
+<p><strong>Упражнение «Произношение»</strong> использует микрофон только пока вы держите кнопку записи. Речь распознаёт служба распознавания речи вашего телефона (обычно Google); приложение звук не сохраняет и никуда не отправляет само.</p>
+<p><strong>Озвучка</strong> слов и текстов выполняется системным синтезатором речи; чтобы прослушивание не прерывалось при выключенном экране, запускается фоновое воспроизведение с уведомлением.</p>
+<p><strong>Разрешения:</strong> микрофон — «Произношение»; уведомления — напоминания о занятиях; фоновое воспроизведение — прослушивание текстов.</p>
+
+<h2 id="children">Дети</h2>
+<p>Приложения не предназначены специально для детей и не собирают сведений о возрасте.</p>
+
+<h2 id="delete">Как удалить данные</h2>
+<p>Все данные хранятся на вашем телефоне: удалите их в настройках приложения или удалите само приложение. Резервные копии, которые вы сохранили сами, удаляются там, где вы их храните. Данных на стороне разработчика нет.</p>
+
+<h2 id="changes">Изменения</h2>
+<p>Если политика изменится, новая версия появится на этой странице с новой датой.</p>
+
+<h2 id="contact">Связь</h2>
+<p>Вопросы о конфиденциальности: <a href="mailto:stefu.apps@gmail.com">stefu.apps@gmail.com</a>.</p>
+
+<h2 id="en" lang="en">English summary</h2>
+<div class="en" lang="en">
+  <p>Stefu apps need no account and have no developer server. Everything you enter stays on your phone; the developer never receives it. There are no ads, analytics or trackers, and no data is sold or shared.</p>
+  <p>Some features go online: the optional AI assistant sends your request directly from the phone to the provider you chose, using your own API key (Anthropic, OpenAI, Google Gemini, Mistral or OpenRouter); currency rates send only a currency code to open.er-api.com (Wallet, Supplies, Projects); Supplies looks up an unknown barcode number in Open Food Facts; Notes and Lessons download example images from Wikimedia; the language trainers send a single word or phrase missing from the built-in dictionary to a translation service (MyMemory, and in some versions Google Translate). Contacts and Scripts do not go online at all. Clients (clients, orders and mailings) sends nothing by default — emails open in your mail app, WhatsApp and SMS open with the text ready; only if you enter the address of your own mail server does it send recipient addresses, names and message text to that server, which you host yourself. Open tracking there is off by default, and the developer has no access to that server.</p>
+  <p>Permissions are used only for the features they serve: notifications and exact alarms for reminders at the time you set; the camera when you tap to take a photo or (Supplies) to read barcodes; contacts (Contacts, Clients) only when you import from your address book; the microphone (language trainers) only while you hold the record button in the pronunciation exercise, and (Planner and other apps with a voice assistant) only after you tap the assistant's microphone button, with speech recognised by your phone's own speech service and not sent anywhere; background playback for reading aloud. Backups are files you save yourself, wherever you choose.</p>
+  <p>To delete your data, clear it in the app or uninstall the app. Contact: <a href="mailto:stefu.apps@gmail.com">stefu.apps@gmail.com</a>.</p>
+</div>
+
+</main>
+</body>
+</html>
