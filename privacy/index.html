@@ -47,7 +47,7 @@
 <main>
 
 <h1>Политика конфиденциальности приложений Stefu</h1>
-<p class="meta">Действует с 1 ноября 2026 года, обновлено 21 декабря 2026 года · Разработчик: Stefu Stepan · Связь: <a href="mailto:stefu.apps@gmail.com">stefu.apps@gmail.com</a></p>
+<p class="meta">Действует с 1 ноября 2026 года, обновлено 22 декабря 2026 года · Разработчик: Stefu Stepan · Связь: <a href="mailto:stefu.apps@gmail.com">stefu.apps@gmail.com</a></p>
 
 <div class="box">
   <p><strong>Коротко.</strong> Приложения Stefu работают без аккаунта и без сервера разработчика. Всё, что вы вводите, хранится только на вашем телефоне. Разработчик эти данные не получает и не видит. В приложениях нет рекламы, аналитики и трекеров.</p>
@@ -58,7 +58,7 @@
 <div class="toc">
   <a href="#wallet">Wallet</a> <a href="#planner">Planner</a> <a href="#notes">Notes</a>
   <a href="#contacts">Contacts</a> <a href="#supplies">Supplies</a> <a href="#projects">Projects</a>
-  <a href="#lessons">Lessons</a> <a href="#business">Business</a> <a href="#scripts">Scripts</a> <a href="#auto">Auto</a> <a href="#clients">Clients</a>
+  <a href="#lessons">Lessons</a> <a href="#business">Business</a> <a href="#scripts">Scripts</a> <a href="#auto">Auto</a> <a href="#clients">Clients</a> <a href="#music">Music</a> <a href="#whisper">Whisper</a>
   <a href="#languages">English, Deutsch, Română, Türkçe, Français, Español, Polski, Italiano, Português</a>
 </div>
 
@@ -172,6 +172,29 @@
 <p><strong>Пароль почтового ящика и ключ сервера</strong> хранятся только на телефоне и в резервную копию не попадают.</p>
 <p><strong>Разрешения:</strong> контакты — только когда вы нажимаете «Импорт из телефонной книги»; выбранные люди копируются внутрь приложения и никуда не отправляются. Камера — по нажатию, чтобы сфотографировать клиента или сделать фото к заметке. Фото, которое вы сами отправили в приложение через «Поделиться», копируется внутрь приложения. Уведомления и точные будильники — напоминания о сроках заказов и задачах. Микрофон — только по нажатию на кнопку голосового ассистента: речь распознаётся на телефоне и никуда не отправляется.</p>
 
+<h2 id="music">Stefu Music</h2>
+<p>Музыкальный плеер для файлов на вашем телефоне. Библиотека, плейлисты, теги, сниппеты, история прослушиваний и настройки хранятся на телефоне. Самая яркая часть песни (сниппет) находится на телефоне, по звуку файла, без интернета.</p>
+<div class="scroll"><table>
+  <tr><th>Когда выходит в интернет</th><th>Что отправляется</th><th>Куда</th></tr>
+  <tr><td>Поиск обложки (только по вашему нажатию)</td><td>Исполнитель и название песни</td><td>itunes.apple.com, api.deezer.com</td></tr>
+  <tr><td>Поиск слов песни и «Обложка в браузере» (по вашему нажатию)</td><td>Исполнитель и название песни открываются поиском в вашем браузере</td><td>google.com</td></tr>
+</table></div>
+<p><strong>Музыкальные файлы</strong> приложение читает только из папок, которые вы сами выбрали; файлы никуда не отправляются.</p>
+<p><strong>Голосовой ввод</strong> (кнопка ассистента) распознаётся на телефоне; звук не записывается и не отправляется.</p>
+<p><strong>Разрешения:</strong> микрофон — только для голосового ввода; фоновое воспроизведение — чтобы музыка играла при выключенном экране.</p>
+
+<h2 id="whisper">Stefu Whisper</h2>
+<p>Расшифровка речи, перевод и озвучка. Записи, расшифровки, переводы и настройки хранятся на телефоне. Модели Whisper распознают речь прямо на телефоне: звук никуда не отправляется.</p>
+<div class="scroll"><table>
+  <tr><th>Когда выходит в интернет</th><th>Что отправляется</th><th>Куда</th></tr>
+  <tr><td>Скачивание модели Whisper (один раз, по вашему выбору)</td><td>Ничего вашего — только загрузка файла модели</td><td>huggingface.co</td></tr>
+  <tr><td>Языки перевода (один раз, по вашему выбору)</td><td>Ничего вашего — языковой пакет скачивает Google ML Kit, затем перевод идёт на телефоне</td><td>Google</td></tr>
+  <tr><td>Режим «Google» (по желанию), если язык не скачан на телефон</td><td>Звук речи — распознаёт служба Android по правилам Google; если язык скачан, распознавание идёт на телефоне</td><td>Google</td></tr>
+  <tr><td>«Исправить с ИИ» (по вашему нажатию)</td><td>Текст копируется в буфер, вы сами вставляете его в чат ИИ в браузере</td><td>выбранный вами сервис: ChatGPT, Gemini или Claude</td></tr>
+</table></div>
+<p><strong>Озвучка</strong> выполняет системный синтезатор речи телефона.</p>
+<p><strong>Разрешения:</strong> микрофон — для записи и диктовки, только пока идёт запись; уведомления — показывают, что идёт запись или расшифровка.</p>
+
 <h2 id="languages">Языковые тренажёры</h2>
 <p id="english"></p><p id="deutsch"></p><p id="romana"></p><p id="turkce"></p><p id="francais"></p><p id="espanol"></p><p id="polski"></p><p id="italiano"></p><p id="portugues"></p><p id="nederlands"></p>
 <p>Stefu English, Stefu Deutsch, Stefu Română, Stefu Türkçe, Stefu Français, Stefu Español, Stefu Polski, Stefu Italiano, Stefu Português и Stefu Nederlands устроены одинаково. Словарь, уроки, ваш прогресс и настройки хранятся на телефоне.</p>
@@ -199,7 +222,7 @@
 <h2 id="en" lang="en">English summary</h2>
 <div class="en" lang="en">
   <p>Stefu apps need no account and have no developer server. Everything you enter stays on your phone; the developer never receives it. There are no ads, analytics or trackers, and no data is sold or shared.</p>
-  <p>Some features go online: the optional AI assistant sends your request directly from the phone to the provider you chose, using your own API key (Anthropic, OpenAI, Google Gemini, Mistral or OpenRouter); currency rates send only a currency code to open.er-api.com (Wallet, Supplies, Projects); Supplies looks up an unknown barcode number in Open Food Facts; Notes and Lessons download example images from Wikimedia; the language trainers send a single word or phrase missing from the built-in dictionary to a translation service (MyMemory, and in some versions Google Translate). Contacts and Scripts do not go online at all. Clients (clients, orders and mailings) sends nothing by default — emails open in your mail app, WhatsApp and SMS open with the text ready; only if you enter the address of your own mail server does it send recipient addresses, names and message text to that server, which you host yourself. Open tracking there is off by default, and the developer has no access to that server.</p>
+  <p>Some features go online: the optional AI assistant sends your request directly from the phone to the provider you chose, using your own API key (Anthropic, OpenAI, Google Gemini, Mistral or OpenRouter); currency rates send only a currency code to open.er-api.com (Wallet, Supplies, Projects); Supplies looks up an unknown barcode number in Open Food Facts; Notes and Lessons download example images from Wikimedia; the language trainers send a single word or phrase missing from the built-in dictionary to a translation service (MyMemory, and in some versions Google Translate). Contacts and Scripts do not go online at all. Clients (clients, orders and mailings) sends nothing by default — emails open in your mail app, WhatsApp and SMS open with the text ready; only if you enter the address of your own mail server does it send recipient addresses, names and message text to that server, which you host yourself. Open tracking there is off by default, and the developer has no access to that server. Stefu Music fetches album covers only when you tap (artist and title to iTunes and Deezer). Stefu Whisper transcribes speech on the phone; it downloads Whisper models from Hugging Face and translation languages via Google ML Kit, and in the optional “Google” mode without a downloaded language the audio is recognised by Google.</p>
   <p>Permissions are used only for the features they serve: notifications and exact alarms for reminders at the time you set; the camera when you tap to take a photo or (Supplies) to read barcodes; contacts (Contacts, Clients) only when you import from your address book; the microphone (language trainers) only while you hold the record button in the pronunciation exercise, and (Planner and other apps with a voice assistant) only after you tap the assistant's microphone button, with speech recognised by your phone's own speech service and not sent anywhere; Notes asks for no microphone permission at all: its voice input opens Android's system speech-recognition window and receives only the recognised text; background playback for reading aloud. Backups are files you save yourself, wherever you choose.</p>
   <p>To delete your data, clear it in the app or uninstall the app. Contact: <a href="mailto:stefu.apps@gmail.com">stefu.apps@gmail.com</a>.</p>
 </div>
